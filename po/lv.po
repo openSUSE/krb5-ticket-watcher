@@ -8,445 +8,447 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-07-26 14:36+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 20:19+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://l10n.opensuse.org/projects/krb5-ticket-"
+"watcher/master/lv/>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: ../src/krb5ticketwatcher.cpp:1195
 #, possible-qt-format
 msgid " for client %1"
-msgstr ""
+msgstr " klientam %1"
 
 #: ../build/ui_pwdialog.h:157 ../build/ui_kinitdialog.h:305
 #: ../build/ui_pwchangedialog.h:173
 msgid "&Cancel"
-msgstr ""
+msgstr "&Atcelt"
 
 #: ../src/krb5ticketwatcher.cpp:301
 msgid "&Change Kerberos Password"
-msgstr ""
+msgstr "Mainīt Kerberos &paroli"
 
 #: ../build/ui_mainwidget.h:140
 msgid "&Close"
-msgstr ""
+msgstr "&Aizvērt"
 
 #: ../src/krb5ticketwatcher.cpp:306
 msgid "&Destroy Ticket"
-msgstr ""
+msgstr "I&znīcināt biļeti"
 
 #: ../build/ui_kinitdialog.h:281
 msgid "&Details..."
-msgstr ""
+msgstr "&Sīkāka informācija..."
 
 #: ../src/krb5ticketwatcher.cpp:291
 msgid "&New Ticket"
-msgstr ""
+msgstr "Jau&na biļete"
 
 #: ../build/ui_pwdialog.h:155 ../build/ui_kinitdialog.h:307
 #: ../build/ui_pwchangedialog.h:175
 msgid "&Ok"
-msgstr ""
+msgstr "&Labi"
 
 #: ../src/krb5ticketwatcher.cpp:316
 msgid "&Quit"
-msgstr ""
+msgstr "&Iziet"
 
 #: ../build/ui_mainwidget.h:138
 msgid "&Refresh"
-msgstr ""
+msgstr "&Atsvaidzināt"
 
 #: ../src/krb5ticketwatcher.cpp:296
 msgid "&Renew Ticket"
-msgstr ""
+msgstr "Atja&unot biļeti"
 
 #: ../src/krb5ticketwatcher.cpp:1298 ../src/krb5ticketwatcher.cpp:1358
 msgid "(none)"
-msgstr ""
+msgstr "(nav)"
 
 #: ../build/ui_kinitdialog.h:279
 msgid "@"
-msgstr ""
+msgstr "@"
 
 #: ../src/krb5ticketwatcher.cpp:1313
 msgid "Addresses"
-msgstr ""
+msgstr "Adreses"
 
 #: ../build/ui_pwdialog.h:158 ../build/ui_mainwidget.h:141
 #: ../build/ui_kinitdialog.h:306 ../build/ui_pwchangedialog.h:174
 msgid "Alt+C"
-msgstr ""
+msgstr "Alt+C"
 
 #: ../build/ui_kinitdialog.h:282
 msgid "Alt+D"
-msgstr ""
+msgstr "Alt+D"
 
 #: ../build/ui_pwdialog.h:156 ../build/ui_kinitdialog.h:308
 #: ../build/ui_pwchangedialog.h:176
 msgid "Alt+O"
-msgstr ""
+msgstr "Alt+O"
 
 #: ../build/ui_mainwidget.h:139
 msgid "Alt+R"
-msgstr ""
+msgstr "Alt+R"
 
 #. Legend: Explain ticket flag "a"
 #: ../src/krb5ticketwatcher.cpp:258
 msgid "Anonymous"
-msgstr ""
+msgstr "Anonīma"
 
 #: ../src/krb5ticketwatcher.cpp:1335
 #, possible-qt-format
 msgid "Broken address (type %1 length %2)"
-msgstr ""
+msgstr "Bojāta adrese (tips %1, garums %2)"
 
 #: ../build/ui_pwchangedialog.h:172
 msgid "Change Kerberos Password"
-msgstr ""
+msgstr "Mainīt Kerberos paroli"
 
 #: ../src/krb5ticketwatcher.cpp:303
 msgid "Change the Kerberos Password"
-msgstr ""
+msgstr "Mainīt Kerberos paroli"
 
 #: ../src/krb5ticketwatcher.cpp:860
 #, possible-qt-format
 msgid "Change the password for principal <b>%1</b>"
-msgstr ""
+msgstr "Mainīt principāla <b>%1</b> paroli"
 
 #: ../src/krb5ticketwatcher.cpp:293
 msgid "Create a new Ticket"
-msgstr ""
+msgstr "Izveidot jaunu biļeti"
 
 #: ../src/krb5ticketwatcher.cpp:302
 msgid "Ctrl+C"
-msgstr ""
+msgstr "Ctrl+C"
 
 #: ../src/krb5ticketwatcher.cpp:307
 msgid "Ctrl+D"
-msgstr ""
+msgstr "Ctrl+D"
 
 #: ../src/krb5ticketwatcher.cpp:292
 msgid "Ctrl+N"
-msgstr ""
+msgstr "Ctrl+N"
 
 #: ../src/krb5ticketwatcher.cpp:317
 msgid "Ctrl+Q"
-msgstr ""
+msgstr "Ctrl+Q"
 
 #: ../src/krb5ticketwatcher.cpp:297
 msgid "Ctrl+R"
-msgstr ""
+msgstr "Ctrl+R"
 
 #: ../src/krb5ticketwatcher.cpp:312
 msgid "Ctrl+S"
-msgstr ""
+msgstr "Ctrl+S"
 
 #: ../src/krb5ticketwatcher.cpp:1404
 msgid "Day(s)"
-msgstr ""
+msgstr "Diena(-as)"
 
 #: ../build/ui_mainwidget.h:130
 msgid "Default credential cache"
-msgstr ""
+msgstr "Noklusējuma akreditācijas datu kešatmiņa"
 
 #: ../src/krb5ticketwatcher.cpp:1110
 #, possible-qt-format
 msgid "Default principal: %3"
-msgstr ""
+msgstr "Noklusējuma principāls: %3"
 
 #. title
 #: ../src/krb5ticketwatcher.cpp:356
 msgid "Destroy Kerberos Ticket Cache?"
-msgstr ""
+msgstr "Vai iznīcināt Kerberos biļešu kešatmiņu?"
 
 #: ../src/krb5ticketwatcher.cpp:308
 msgid "Destroy the Ticket"
-msgstr ""
+msgstr "Iznīcināt biļeti"
 
 #. message text
 #: ../src/krb5ticketwatcher.cpp:358
 msgid "Do you want to destroy the ticket cache?"
-msgstr ""
+msgstr "Vai vēlaties iznīcināt biļešu kešatmiņu?"
 
 #: ../build/ui_pwchangedialog.h:177
 msgid "Enter new password:"
-msgstr ""
+msgstr "Ievadiet jauno paroli:"
 
 #. title
 #: ../src/krb5ticketwatcher.cpp:366
 msgid "Error !"
-msgstr ""
+msgstr "Kļūda!"
 
 #: ../src/krb5ticketwatcher.cpp:1085
 msgid "Error while setting cache flags"
-msgstr ""
+msgstr "Kļūda, iestatot kešatmiņas karogus"
 
 #: ../src/krb5ticketwatcher.cpp:1238
 msgid "Expires"
-msgstr ""
+msgstr "Derīga līdz"
 
 #. kdc unreachable, return
 #: ../src/krb5ticketwatcher.cpp:716 ../src/krb5ticketwatcher.cpp:828
 msgid "Failure"
-msgstr ""
+msgstr "Kļūme"
 
 #. Legend: Explain ticket flag "F"
 #: ../src/krb5ticketwatcher.cpp:232
 msgid "Forwardable"
-msgstr ""
+msgstr "Pārsūtāma"
 
 #. Legend: Explain ticket flag "f"
 #: ../src/krb5ticketwatcher.cpp:234
 msgid "Forwarded"
-msgstr ""
+msgstr "Pārsūtīta"
 
 #. Legend: Explain ticket flag "H"
 #: ../src/krb5ticketwatcher.cpp:250
 msgid "HW Auth"
-msgstr ""
+msgstr "Aparatūras autentifikācija"
 
 #: ../src/main.cpp:70
 msgid "I couldn't detect any system tray on this system."
-msgstr ""
+msgstr "Šajā sistēmā neizdevās atrast sistēmas ikonu joslu."
 
 #. Legend: Explain ticket flag "I"
 #: ../src/krb5ticketwatcher.cpp:248
 msgid "Initial"
-msgstr ""
+msgstr "Sākotnējā"
 
 #. Legend: Explain ticket flag "i"
 #: ../src/krb5ticketwatcher.cpp:244
 msgid "Invalid"
-msgstr ""
+msgstr "Nederīga"
 
 #. Invalid password, try again.
 #: ../src/krb5ticketwatcher.cpp:571
 msgid "Invalid Password"
-msgstr ""
+msgstr "Nederīga parole"
 
 #: ../src/krb5ticketwatcher.cpp:525
 msgid "Invalid principal name"
-msgstr ""
+msgstr "Nederīgs principāla nosaukums"
 
 #: ../build/ui_pwdialog.h:154
 msgid "Kerberos Password Dialog"
-msgstr ""
+msgstr "Kerberos paroles dialoglodziņš"
 
 #: ../build/ui_mainwidget.h:129
 msgid "Kerberos Ticket List"
-msgstr ""
+msgstr "Kerberos biļešu saraksts"
 
 #: ../src/krb5ticketwatcher.cpp:1286
 msgid "Key Encryption Type"
-msgstr ""
+msgstr "Atslēgas šifrēšanas tips"
 
 #: ../build/ui_kinitdialog.h:287
 msgid "Lifetime:"
-msgstr ""
+msgstr "Derīguma laiks:"
 
 #. Legend: Explain ticket flag "D"
 #: ../src/krb5ticketwatcher.cpp:240
 msgid "May Postdate"
-msgstr ""
+msgstr "Drīkst datēt ar vēlāku laiku"
 
 #: ../build/ui_kinitdialog.h:276
 msgid "New Ticket"
-msgstr ""
+msgstr "Jauna biļete"
 
 #: ../src/krb5ticketwatcher.cpp:1421
 msgid "No Credential Cache found"
-msgstr ""
+msgstr "Akreditācijas datu kešatmiņa nav atrasta"
 
 #: ../src/krb5ticketwatcher.cpp:1079
 msgid "No credentials cache found"
-msgstr ""
+msgstr "Akreditācijas datu kešatmiņa nav atrasta"
 
 #. Legend: Explain ticket flag "O"
 #: ../src/krb5ticketwatcher.cpp:256
 msgid "Ok as Delegate"
-msgstr ""
+msgstr "Der deleģēšanai"
 
 #: ../src/krb5ticketwatcher.cpp:901
 msgid "Password change failed"
-msgstr ""
+msgstr "Neizdevās nomainīt paroli"
 
 #: ../build/ui_kinitdialog.h:280
 msgid "Password:"
-msgstr ""
+msgstr "Parole:"
 
 #: ../src/krb5ticketwatcher.cpp:751
 #, possible-qt-format
 msgid "Please enter the Kerberos password for <b>%1</b>"
-msgstr ""
+msgstr "Lūdzu, ievadiet Kerberos paroli principālam <b>%1</b>"
 
 #. Legend: Explain ticket flag "d"
 #: ../src/krb5ticketwatcher.cpp:242
 msgid "Postdated"
-msgstr ""
+msgstr "Datēta ar vēlāku laiku"
 
 #. Legend: Explain ticket flag "A"
 #: ../src/krb5ticketwatcher.cpp:252
 msgid "Pre Auth"
-msgstr ""
+msgstr "Iepriekšēja autentifikācija"
 
 #: ../build/ui_kinitdialog.h:278
 msgid "Principal:"
-msgstr ""
+msgstr "Principāls:"
 
 #: ../build/ui_mainwidget.h:135
 msgid "Property"
-msgstr ""
+msgstr "Īpašība"
 
 #. Legend: Explain ticket flag "p"
 #: ../src/krb5ticketwatcher.cpp:236
 msgid "Proxiable"
-msgstr ""
+msgstr "Pilnvarojama starpniekam"
 
 #. Legend: Explain ticket flag "P"
 #: ../src/krb5ticketwatcher.cpp:238
 msgid "Proxy"
-msgstr ""
+msgstr "Starpnieka"
 
 #: ../src/krb5ticketwatcher.cpp:318
 msgid "Quit krb5TicketWatcher"
-msgstr ""
+msgstr "Iziet no krb5TicketWatcher"
 
 #: ../src/krb5ticketwatcher.cpp:311
 msgid "Re&store"
-msgstr ""
+msgstr "At&jaunot"
 
 #: ../build/ui_pwchangedialog.h:178
 msgid "Reenter password:"
-msgstr ""
+msgstr "Atkārtoti ievadiet paroli:"
 
 #: ../src/krb5ticketwatcher.cpp:298
 msgid "Renew the Ticket"
-msgstr ""
+msgstr "Atjaunot biļeti"
 
 #: ../src/krb5ticketwatcher.cpp:1244
 msgid "Renew until"
-msgstr ""
+msgstr "Atjaunojama līdz"
 
 #. Legend: Explain ticket flag "R"
 #: ../src/krb5ticketwatcher.cpp:246
 msgid "Renewable"
-msgstr ""
+msgstr "Atjaunojama"
 
 #: ../build/ui_kinitdialog.h:296
 msgid "Renewable for:"
-msgstr ""
+msgstr "Atjaunojama vēl:"
 
 #: ../src/krb5ticketwatcher.cpp:313
 msgid "Restore the Window"
-msgstr ""
+msgstr "Atjaunot logu"
 
 #: ../src/krb5ticketwatcher.cpp:1218
 msgid "Service principal"
-msgstr ""
+msgstr "Pakalpojuma principāls"
 
 #: ../src/main.cpp:69
 msgid "Systray"
-msgstr ""
+msgstr "Sistēmas ikonu josla"
 
 #. Invalid password, try again.
 #: ../src/krb5ticketwatcher.cpp:705 ../src/krb5ticketwatcher.cpp:823
 msgid "The password you entered is invalid"
-msgstr ""
+msgstr "Ievadītā parole nav derīga"
 
 #: ../src/krb5ticketwatcher.cpp:864
 msgid "The passwords are not equal"
-msgstr ""
+msgstr "Paroles nesakrīt"
 
 #: ../src/krb5ticketwatcher.cpp:1289
 msgid "Ticket Encryption Type"
-msgstr ""
+msgstr "Biļetes šifrēšanas tips"
 
 #: ../build/ui_kinitdialog.h:284
 msgid "Ticket Flags"
-msgstr ""
+msgstr "Biļetes karogi"
 
 #: ../build/ui_mainwidget.h:136
 msgid "Ticket Flags Legend"
-msgstr ""
+msgstr "Biļetes karogu apzīmējumi"
 
 #. message text
 #: ../src/krb5ticketwatcher.cpp:368
 msgid "Ticket cache cannot be destroyed."
-msgstr ""
+msgstr "Biļešu kešatmiņu nevar iznīcināt."
 
 #: ../src/krb5ticketwatcher.cpp:1079 ../src/krb5ticketwatcher.cpp:1085
 #: ../src/krb5ticketwatcher.cpp:1106
 #, possible-qt-format
 msgid "Ticket cache: %1:%2"
-msgstr ""
+msgstr "Biļešu kešatmiņa: %1:%2"
 
 #: ../src/krb5ticketwatcher.cpp:1436
 #, possible-qt-format
 msgid "Ticket expires in %1"
-msgstr ""
+msgstr "Biļetes derīgums beigsies pēc %1"
 
 #: ../src/krb5ticketwatcher.cpp:1279
 msgid "Ticket flags"
-msgstr ""
+msgstr "Biļetes karogi"
 
 #: ../src/krb5ticketwatcher.cpp:397 ../src/krb5ticketwatcher.cpp:425
 msgid "Ticket renewed"
-msgstr ""
+msgstr "Biļete atjaunota"
 
 #: ../src/krb5ticketwatcher.cpp:398 ../src/krb5ticketwatcher.cpp:426
 msgid "Ticket successfully renewed."
-msgstr ""
+msgstr "Biļete ir sekmīgi atjaunota."
 
 #: ../build/ui_mainwidget.h:133
 msgid "Time Remaining"
-msgstr ""
+msgstr "Atlikušais laiks"
 
 #. Legend: Explain ticket flag "T"
 #: ../src/krb5ticketwatcher.cpp:254
 msgid "Transit Policy Checked"
-msgstr ""
+msgstr "Tranzīta politika pārbaudīta"
 
 #: ../src/krb5ticketwatcher.cpp:1354
 #, possible-qt-format
 msgid "Unknown address type %1"
-msgstr ""
+msgstr "Nezināms adreses tips %1"
 
 #. principal unknown
 #: ../src/krb5ticketwatcher.cpp:583
 msgid "Unknown principal"
-msgstr ""
+msgstr "Nezināms principāls"
 
 #: ../src/krb5ticketwatcher.cpp:586
 msgid "Unknown realm"
-msgstr ""
+msgstr "Nezināms apgabals (realm)"
 
 #: ../src/krb5ticketwatcher.cpp:1234
 msgid "Valid starting"
-msgstr ""
+msgstr "Derīga no"
 
 #: ../build/ui_mainwidget.h:134
 msgid "Value"
-msgstr ""
+msgstr "Vērtība"
 
 #: ../src/krb5ticketwatcher.cpp:158 ../src/krb5ticketwatcher.cpp:941
 #: ../src/krb5ticketwatcher.cpp:967 ../src/krb5ticketwatcher.cpp:1006
 #: ../src/krb5ticketwatcher.cpp:1021 ../build/ui_kinitdialog.h:291
 #: ../build/ui_kinitdialog.h:300
 msgid "days"
-msgstr ""
+msgstr "dienas"
 
 #: ../build/ui_kinitdialog.h:288 ../build/ui_kinitdialog.h:297
 msgid "default"
-msgstr ""
+msgstr "noklusējums"
 
 #: ../build/ui_kinitdialog.h:285
 msgid "forwardable"
-msgstr ""
+msgstr "pārsūtāma"
 
 #. init with translations
 #: ../src/krb5ticketwatcher.cpp:157 ../src/krb5ticketwatcher.cpp:945
@@ -454,20 +456,20 @@ msgstr ""
 #: ../src/krb5ticketwatcher.cpp:1020 ../build/ui_kinitdialog.h:292
 #: ../build/ui_kinitdialog.h:301
 msgid "hours"
-msgstr ""
+msgstr "stundas"
 
 #: ../src/krb5ticketwatcher.cpp:949 ../src/krb5ticketwatcher.cpp:975
 #: ../src/krb5ticketwatcher.cpp:1004 ../src/krb5ticketwatcher.cpp:1019
 #: ../build/ui_kinitdialog.h:293 ../build/ui_kinitdialog.h:302
 msgid "minutes"
-msgstr ""
+msgstr "minūtes"
 
 #: ../build/ui_kinitdialog.h:286
 msgid "proxiable"
-msgstr ""
+msgstr "pilnvarojama starpniekam"
 
 #: ../src/krb5ticketwatcher.cpp:954 ../src/krb5ticketwatcher.cpp:980
 #: ../src/krb5ticketwatcher.cpp:1003 ../src/krb5ticketwatcher.cpp:1018
 #: ../build/ui_kinitdialog.h:294 ../build/ui_kinitdialog.h:303
 msgid "seconds"
-msgstr ""
+msgstr "sekundes"
